@@ -54,40 +54,43 @@ _AI session 365-day totals cover 52 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 180,482 | 6.1M | 113.6M | 38,873.7M | 1,353.9M | 96.6% | 986 | 568.6h |
+| claude-opus-5-5 | 181,117 | 6.0M | 113.8M | 38,896.5M | 1,353.2M | 96.6% | 989 | 569.5h |
 | gpt-6.2-astra | 451 | 1.3M | 101K | 26.7M | 0 | 95.1% | 7 | 0.8h |
-| claude-haiku-5-5 | 201 | 804 | 67K | 4.0M | 2.7M | 59.4% | 35 | 0.2h |
+| claude-haiku-5-5 | 213 | 852 | 71K | 4.2M | 2.9M | 58.6% | 37 | 0.2h |
 | claude-sonnet-5-5 | 73 | 167 | 35K | 3.7M | 668K | 85.0% | 11 | 0.2h |
 | gpt-5.6-luna | 60 | 224K | 6K | 1.2M | 0 | 84.9% | 1 | 0.0h |
 | gpt-6-luna | 3 | 73K | 15 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **181,270** | **7.8M** | **113.8M** | **38,909.5M** | **1,357.4M** | **96.6%** | **1,037** | **569.8h** |
+| **Total** | **181,917** | **7.7M** | **114.1M** | **38,932.5M** | **1,356.8M** | **96.6%** | **1,042** | **570.8h** |
 
-_40,388.6M total tokens processed. 96.6% cache hit rate._
+_40,411.3M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 222,539 | 7.9M | 143.8M | 47,764.5M | 1,761.3M | 96.4% | 1,076 | 700.8h |
+| claude-opus-5-5 | 223,567 | 7.9M | 144.4M | 47,932.3M | 1,766.2M | 96.4% | 1,080 | 703.0h |
 | gpt-5.5 | 1,655 | 6.4M | 558K | 112.7M | 0 | 94.6% | 6 | 2.5h |
 | gpt-6.2-astra | 451 | 1.3M | 101K | 26.7M | 0 | 95.1% | 7 | 0.8h |
-| claude-haiku-5-5 | 392 | 1K | 139K | 11.8M | 3.6M | 76.4% | 40 | 0.7h |
+| claude-haiku-5-5 | 404 | 1K | 143K | 11.9M | 3.8M | 75.6% | 42 | 0.7h |
 | gpt-6.1-sol | 368 | 2.9M | 63K | 121.2M | 0 | 97.7% | 1 | 0.4h |
 | claude-sonnet-5-5 | 73 | 167 | 35K | 3.7M | 668K | 85.0% | 11 | 0.2h |
 | gpt-5.6-luna | 60 | 224K | 6K | 1.2M | 0 | 84.9% | 1 | 0.0h |
 | gpt-6-luna | 10 | 137K | 50 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **225,548** | **19.0M** | **144.7M** | **48,042.1M** | **1,765.6M** | **96.4%** | **1,135** | **705.4h** |
+| **Total** | **226,588** | **19.0M** | **145.3M** | **48,210.1M** | **1,770.7M** | **96.4%** | **1,141** | **707.6h** |
 
-_49,971.5M total tokens processed. 96.4% cache hit rate._
+_50,145.2M total tokens processed. 96.4% cache hit rate._
 <!-- STATS-END -->
 
 <!-- CONTRIBUTIONS-START -->
+## Contributions
+
+- **[aidevops](https://github.com/marcusquinn/aidevops)** -- Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.
 <!-- CONTRIBUTIONS-END -->
 
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-11-28 23:04 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-11-29 00:06 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
