@@ -37,8 +37,8 @@ I work directly with every client, explain things in plain English, and don't lo
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.5h | 1.6h | 22.9h | 26.5h |
 | Additive observed work | 2.2h | 61.5h | 233.0h | 358.7h |
-| Interactive sessions | 4 | 73 | 246 | 378 |
-| Worker sessions | 56 | 256 | 853 | 923 |
+| Interactive sessions | 5 | 74 | 247 | 379 |
+| Worker sessions | 59 | 259 | 856 | 926 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -54,20 +54,20 @@ _AI session 365-day totals cover 69 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 170,270 | 5.1M | 105.6M | 35,807.7M | 1,238.0M | 96.6% | 1,075 | 524.5h |
+| claude-opus-5-5 | 170,700 | 5.2M | 105.7M | 35,849.5M | 1,239.9M | 96.6% | 1,079 | 525.3h |
 | gpt-6.2-astra | 451 | 1.3M | 101K | 26.7M | 0 | 95.1% | 7 | 0.8h |
 | claude-haiku-5-5 | 224 | 896 | 75K | 4.2M | 3.3M | 55.7% | 40 | 0.3h |
 | claude-sonnet-5-5 | 94 | 215 | 45K | 4.9M | 875K | 84.9% | 14 | 0.3h |
 | gpt-6-luna | 3 | 73K | 15 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **171,042** | **6.6M** | **105.8M** | **35,843.5M** | **1,242.3M** | **96.6%** | **1,133** | **525.8h** |
+| **Total** | **171,472** | **6.6M** | **106.0M** | **35,885.3M** | **1,244.1M** | **96.6%** | **1,137** | **526.6h** |
 
-_37,198.3M total tokens processed. 96.6% cache hit rate._
+_37,242.1M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 225,615 | 7.9M | 145.2M | 48,159.1M | 1,775.2M | 96.4% | 1,199 | 706.9h |
+| claude-opus-5-5 | 226,045 | 7.9M | 145.4M | 48,200.9M | 1,777.0M | 96.4% | 1,203 | 707.7h |
 | gpt-5.5 | 1,655 | 6.4M | 558K | 112.7M | 0 | 94.6% | 6 | 2.5h |
 | gpt-6.2-astra | 451 | 1.3M | 101K | 26.7M | 0 | 95.1% | 7 | 0.8h |
 | claude-haiku-5-5 | 415 | 1K | 148K | 11.9M | 4.2M | 73.8% | 45 | 0.7h |
@@ -75,9 +75,9 @@ _37,198.3M total tokens processed. 96.6% cache hit rate._
 | claude-sonnet-5-5 | 94 | 215 | 45K | 4.9M | 875K | 84.9% | 14 | 0.3h |
 | gpt-5.6-luna | 60 | 224K | 6K | 1.2M | 0 | 84.9% | 1 | 0.0h |
 | gpt-6-luna | 10 | 137K | 50 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **228,668** | **19.0M** | **146.1M** | **48,438.0M** | **1,780.3M** | **96.4%** | **1,266** | **711.7h** |
+| **Total** | **229,098** | **19.0M** | **146.3M** | **48,479.8M** | **1,782.2M** | **96.4%** | **1,270** | **712.5h** |
 
-_50,383.6M total tokens processed. 96.4% cache hit rate._
+_50,427.4M total tokens processed. 96.4% cache hit rate._
 <!-- STATS-END -->
 
 <!-- CONTRIBUTIONS-START -->
@@ -89,7 +89,7 @@ _50,383.6M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-01 14:03 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-01 15:06 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
