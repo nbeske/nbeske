@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "nbeske",
-  "updated": "2026-12-02",
-  "through": "2026-12-01",
+  "updated": "2026-12-03",
+  "through": "2026-12-02",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 3838,
+  "total": 4025,
   "months": [
     {
       "month": "2017-12",
@@ -548,8 +548,8 @@
     },
     {
       "month": "2026-12",
-      "total": 164,
-      "cumulative": 3838
+      "total": 351,
+      "cumulative": 4025
     }
   ]
 }
