@@ -30,7 +30,7 @@ I work directly with every client, explain things in plain English, and don't lo
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 16.2h | 106.6h | 586.7h | ~5579h* |
+| Screen time (Mac) | 16.2h | 122.8h | 602.9h | ~5479h* |
 | Input activity (Mac) | 3.6h | 34h | 123h | ~1818h* |
 | Interactive human attention | 2.4h | 23.9h | 83.9h | 179.4h |
 | Interactive AI generation | 2.1h | 21.9h | 124.3h | 192.1h |
@@ -40,7 +40,7 @@ I work directly with every client, explain things in plain English, and don't lo
 | Interactive sessions | 9 | 132 | 316 | 488 |
 | Worker sessions | 43 | 334 | 1,028 | 1,130 |
 
-_Screen time from screen-time-history:daily-observations; collection status: ok, stale. *365-day estimate uses observed calendar coverage._
+_Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
 _Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (24.7 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
 
@@ -89,7 +89,7 @@ _58,600.8M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-05 09:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-05 10:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
