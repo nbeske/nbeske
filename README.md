@@ -30,25 +30,25 @@ I work directly with every client, explain things in plain English, and don't lo
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 24h | 122.8h | 602.9h | ~5600h* |
-| Input activity (Mac) | 0.2h | 31.3h | 125.8h | ~1720h* |
-| Interactive human attention | 0.0h | 22.1h | 81.9h | 180.3h |
-| Interactive AI generation | 0.0h | 20.2h | 121.9h | 192.4h |
+| Screen time (Mac) | 24h | 98.8h | 578.9h | ~5600h* |
+| Input activity (Mac) | 4.2h | 33.9h | 130.1h | ~1714h* |
+| Interactive human attention | 2.4h | 23.2h | 77.8h | 182.7h |
+| Interactive AI generation | 0.5h | 20.1h | 119.1h | 192.9h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 0.5h | 8.9h | 29.4h | 35.0h |
-| Additive observed work | 0.5h | 51.1h | 233.2h | 407.6h |
-| Interactive sessions | 1 | 115 | 303 | 489 |
-| Worker sessions | 75 | 387 | 1,147 | 1,254 |
+| Worker/headless AI generation | 1.5h | 9.9h | 29.4h | 36.4h |
+| Additive observed work | 4.4h | 53.2h | 226.4h | 412.0h |
+| Interactive sessions | 1 | 111 | 290 | 489 |
+| Worker sessions | 32 | 342 | 1,121 | 1,254 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
-_Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (26.7 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
+_Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (27.7 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
 
 _Periods are completed local calendar days ending at midnight; today is excluded._
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 75 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 76 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -91,7 +91,7 @@ _59,467.0M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-08 04:06 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-08 08:22 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
