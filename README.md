@@ -30,7 +30,7 @@ I work directly with every client, explain things in plain English, and don't lo
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 24h | 98.8h | 578.9h | ~5600h* |
+| Screen time (Mac) | 24h | 122.8h | 602.9h | ~5658h* |
 | Input activity (Mac) | 4.2h | 33.9h | 130.1h | ~1714h* |
 | Interactive human attention | 2.4h | 23.2h | 77.8h | 182.7h |
 | Interactive AI generation | 0.5h | 20.1h | 119.1h | 192.9h |
@@ -91,7 +91,7 @@ _59,467.0M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-08 08:22 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-08 10:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
