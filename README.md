@@ -30,15 +30,15 @@ I work directly with every client, explain things in plain English, and don't lo
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 24h | 122.8h | 602.9h | ~5713h* |
-| Input activity (Mac) | 9.7h | 33.9h | 133.5h | ~1777h* |
-| Interactive human attention | 2.8h | 18.4h | 76.1h | 185.5h |
-| Interactive AI generation | 3.2h | 17.4h | 118.7h | 196.1h |
+| Screen time (Mac) | 24h | 136.2h | 578.9h | ~5713h* |
+| Input activity (Mac) | 5.5h | 33.7h | 131.9h | ~1786h* |
+| Interactive human attention | 4.8h | 20.7h | 76.8h | 190.3h |
+| Interactive AI generation | 5.1h | 19.4h | 119.7h | 201.3h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 0.2h | 6.8h | 29.6h | 36.7h |
-| Additive observed work | 6.3h | 42.7h | 224.4h | 418.3h |
-| Interactive sessions | 85 | 174 | 378 | 587 |
-| Worker sessions | 35 | 300 | 1,155 | 1,289 |
+| Worker/headless AI generation | 1.8h | 8.2h | 23.4h | 38.4h |
+| Additive observed work | 11.7h | 48.3h | 219.9h | 430.0h |
+| Interactive sessions | 30 | 145 | 361 | 587 |
+| Worker sessions | 26 | 253 | 1,103 | 1,289 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -48,7 +48,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 77 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 78 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -91,7 +91,7 @@ _61,735.2M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-10 04:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-10 08:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
