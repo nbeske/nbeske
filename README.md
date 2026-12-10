@@ -37,7 +37,7 @@ I work directly with every client, explain things in plain English, and don't lo
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 1.8h | 8.2h | 23.4h | 38.4h |
 | Additive observed work | 11.7h | 48.3h | 219.9h | 430.0h |
-| Interactive sessions | 93 | 208 | 424 | 650 |
+| Interactive sessions | 126 | 241 | 457 | 683 |
 | Worker sessions | 26 | 253 | 1,103 | 1,289 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
@@ -54,15 +54,15 @@ _AI session 365-day totals cover 78 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 128,484 | 3.5M | 77.0M | 26,193.5M | 884.0M | 96.7% | 1,286 | 390.5h |
+| claude-opus-5-5 | 128,476 | 3.5M | 77.0M | 26,191.6M | 884.0M | 96.7% | 1,285 | 390.5h |
 | subq-savant-1.4-free | 619 | 43.1M | 180K | 517.4M | 0 | 92.3% | 6 | 2.1h |
 | gpt-6.2-astra | 614 | 1.8M | 135K | 38.5M | 0 | 95.4% | 9 | 1.0h |
 | claude-haiku-5-5 | 594 | 2K | 197K | 7.1M | 13.2M | 35.1% | 107 | 0.7h |
 | claude-sonnet-5-5 | 313 | 10K | 135K | 17.7M | 2.6M | 87.0% | 44 | 0.9h |
 | gpt-6-luna | 6 | 165K | 30 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **130,630** | **48.6M** | **77.7M** | **26,774.4M** | **899.8M** | **96.6%** | **1,450** | **395.3h** |
+| **Total** | **130,622** | **48.6M** | **77.7M** | **26,772.5M** | **899.8M** | **96.6%** | **1,449** | **395.2h** |
 
-_27,800.7M total tokens processed. 96.6% cache hit rate._
+_27,798.7M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -91,7 +91,7 @@ _61,735.2M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-10 19:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-10 20:03 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
