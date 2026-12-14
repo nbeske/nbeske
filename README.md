@@ -54,15 +54,15 @@ _AI session 365-day totals cover 82 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 110,290 | 2.2M | 64.4M | 22,650.1M | 738.0M | 96.8% | 1,298 | 317.6h |
+| claude-opus-5-5 | 110,279 | 2.2M | 64.4M | 22,649.7M | 737.9M | 96.8% | 1,297 | 317.6h |
 | gpt-6.2-astra | 731 | 2.5M | 164K | 45.1M | 0 | 94.7% | 11 | 1.2h |
 | subq-savant-1.4-free | 619 | 43.1M | 180K | 517.4M | 0 | 92.3% | 6 | 2.1h |
 | claude-haiku-5-5 | 613 | 2K | 200K | 7.2M | 13.7M | 34.6% | 124 | 0.7h |
 | claude-sonnet-5-5 | 559 | 11K | 262K | 30.6M | 4.2M | 87.7% | 72 | 1.3h |
 | gpt-6-luna | 6 | 165K | 30 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **112,818** | **48.0M** | **65.2M** | **23,250.7M** | **756.0M** | **96.7%** | **1,507** | **323.0h** |
+| **Total** | **112,807** | **48.0M** | **65.2M** | **23,250.3M** | **755.9M** | **96.7%** | **1,506** | **323.0h** |
 
-_24,120.0M total tokens processed. 96.7% cache hit rate._
+_24,119.6M total tokens processed. 96.7% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -91,7 +91,7 @@ _63,363.0M total tokens processed. 96.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-14 13:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-14 14:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
