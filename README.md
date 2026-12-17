@@ -30,7 +30,7 @@ I work directly with every client, explain things in plain English, and don't lo
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 9.2h | 144h | 578.9h | ~6052h* |
+| Screen time (Mac) | 9.2h | 153.2h | 588.1h | ~6009h* |
 | Input activity (Mac) | 4.5h | 30.1h | 120.8h | ~1743h* |
 | Interactive human attention | 1.8h | 17.6h | 70.2h | 207.9h |
 | Interactive AI generation | 1.5h | 22.3h | 125.5h | 223.7h |
@@ -56,16 +56,16 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 30,546 | 677K | 16.4M | 5,701.6M | 205.5M | 96.5% | 1,415 | 86.5h |
+| claude-opus-5-5 | 30,542 | 677K | 16.4M | 5,701.5M | 205.5M | 96.5% | 1,413 | 86.5h |
 | claude-sonnet-5-5 | 707 | 11K | 294K | 36.8M | 5.1M | 87.6% | 101 | 1.6h |
 | subq-savant-1.4-free | 195 | 13.1M | 56K | 170.8M | 0 | 92.8% | 6 | 0.7h |
 | gpt-6.2-astra | 187 | 782K | 42K | 10.9M | 0 | 93.3% | 11 | 0.3h |
 | claude-haiku-5-5 | 151 | 604 | 41K | 1.5M | 3.5M | 29.7% | 151 | 0.2h |
 | gpt-6-luna | 2 | 55K | 10 | 0 | 0 | 0.0% | 2 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **31,789** | **14.6M** | **16.8M** | **5,921.8M** | **214.3M** | **96.3%** | **1,681** | **89.3h** |
+| **Total** | **31,785** | **14.6M** | **16.8M** | **5,921.7M** | **214.2M** | **96.3%** | **1,679** | **89.3h** |
 
-_6,167.7M total tokens processed. 96.3% cache hit rate._
+_6,167.6M total tokens processed. 96.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -88,10 +88,10 @@ _12,333.4M total tokens processed. 96.1% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 29,390 | 6,020.6M | 58,908 | 12,186.3M | 1,949 |
+| OpenCode | 29,386 | 6,020.5M | 58,908 | 12,186.3M | 1,949 |
 | OpenCode 2 | 2,347 | 140.9M | 2,348 | 140.9M | 323 |
 | Claude Code | 52 | 6.1M | 52 | 6.1M | 1 |
-| **Total** | **31,789** | **6,167.7M** | **61,308** | **12,333.4M** | **2,273** |
+| **Total** | **31,785** | **6,167.6M** | **61,308** | **12,333.4M** | **2,273** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -105,7 +105,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-17 10:03 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-17 11:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
