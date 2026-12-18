@@ -56,16 +56,16 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 29,146 | 588K | 15.5M | 5,470.2M | 195.5M | 96.5% | 1,391 | 82.4h |
+| claude-opus-5-5 | 29,102 | 560K | 15.5M | 5,460.6M | 194.6M | 96.5% | 1,387 | 82.2h |
 | claude-sonnet-5-5 | 707 | 11K | 294K | 36.8M | 5.1M | 87.6% | 101 | 1.6h |
 | subq-savant-1.4-free | 195 | 13.1M | 56K | 170.8M | 0 | 92.8% | 6 | 0.7h |
 | gpt-6.2-astra | 187 | 782K | 42K | 10.9M | 0 | 93.3% | 11 | 0.3h |
 | claude-haiku-5-5 | 156 | 624 | 43K | 1.5M | 3.7M | 28.8% | 156 | 0.2h |
 | gpt-6-luna | 2 | 55K | 10 | 0 | 0 | 0.0% | 2 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **30,394** | **14.6M** | **15.9M** | **5,690.4M** | **204.4M** | **96.3%** | **1,662** | **85.1h** |
+| **Total** | **30,350** | **14.5M** | **15.9M** | **5,680.8M** | **203.5M** | **96.3%** | **1,658** | **85.0h** |
 
-_5,925.5M total tokens processed. 96.3% cache hit rate._
+_5,914.9M total tokens processed. 96.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -88,10 +88,10 @@ _12,336.8M total tokens processed. 96.1% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 27,836 | 5,771.5M | 58,842 | 12,182.9M | 1,947 |
+| OpenCode | 27,792 | 5,761.0M | 58,842 | 12,182.9M | 1,947 |
 | OpenCode 2 | 2,506 | 147.7M | 2,507 | 147.7M | 353 |
 | Claude Code | 52 | 6.1M | 52 | 6.1M | 1 |
-| **Total** | **30,394** | **5,925.5M** | **61,401** | **12,336.8M** | **2,301** |
+| **Total** | **30,350** | **5,914.9M** | **61,401** | **12,336.8M** | **2,301** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -105,7 +105,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-18 03:47 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-18 04:20 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
