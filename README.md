@@ -58,13 +58,13 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-6.3-astra | 6,131 | 26.2M | 2.3M | 753.1M | 0 | 96.6% | 289 | 20.0h |
 | claude-opus-5-5 | 281 | 788 | 77K | 6.0M | 3.2M | 65.1% | 113 | 0.5h |
-| claude-sonnet-5-5 | 102 | 244 | 43K | 4.5M | 1.2M | 79.2% | 34 | 0.2h |
+| claude-sonnet-5-5 | 99 | 244 | 43K | 4.5M | 1.2M | 79.2% | 31 | 0.2h |
 | gpt-6-luna | 15 | 841K | 3K | 57K | 0 | 6.4% | 15 | 0.0h |
 | inkling | 9 | 30K | 120 | 29K | 0 | 49.1% | 8 | 0.0h |
 | glimmer | 5 | 26K | 165 | 25K | 0 | 49.1% | 4 | 0.0h |
 | claude-haiku-5-5 | 1 | 4 | 28 | 0 | 98K | 0.0% | 1 | 0.0h |
 | preview | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **6,545** | **27.1M** | **2.5M** | **763.8M** | **4.5M** | **96%** | **465** | **20.7h** |
+| **Total** | **6,542** | **27.1M** | **2.5M** | **763.8M** | **4.5M** | **96%** | **462** | **20.7h** |
 
 _798.0M total tokens processed. 96% cache hit rate._
 
@@ -129,7 +129,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-28 12:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-28 13:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
