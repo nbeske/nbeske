@@ -56,16 +56,16 @@ _Assistant session sources: Claude Code, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.3-astra | 4,465 | 15.0M | 1.7M | 593.5M | 0 | 97.5% | 164 | 16.5h |
+| gpt-6.3-astra | 4,457 | 15.0M | 1.7M | 593.4M | 0 | 97.5% | 162 | 16.5h |
 | claude-sonnet-5-5 | 524 | 1K | 200K | 38.2M | 2.2M | 94.5% | 45 | 1.0h |
 | claude-opus-5-5 | 477 | 1K | 131K | 10.3M | 5.2M | 66.5% | 190 | 0.8h |
 | gpt-6-luna | 33 | 1.3M | 2K | 268K | 0 | 16.7% | 25 | 0.1h |
 | inkling | 9 | 30K | 120 | 29K | 0 | 49.1% | 8 | 0.0h |
 | glimmer | 5 | 26K | 165 | 25K | 0 | 49.1% | 4 | 0.0h |
 | preview | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **5,514** | **16.4M** | **2.0M** | **642.4M** | **7.4M** | **96.4%** | **437** | **18.5h** |
+| **Total** | **5,506** | **16.4M** | **2.0M** | **642.3M** | **7.4M** | **96.4%** | **435** | **18.5h** |
 
-_668.4M total tokens processed. 96.4% cache hit rate._
+_668.2M total tokens processed. 96.4% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -128,7 +128,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-30 12:02 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-30 13:05 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
