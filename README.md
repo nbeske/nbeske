@@ -30,7 +30,7 @@ I work directly with every client, explain things in plain English, and don't lo
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 24h | 168h | 609.2h | ~6421h* |
+| Screen time (Mac) | 24h | 168h | 633.2h | ~6450h* |
 | Input activity (Mac) | 0h | 10.6h | 103.1h | ~1566h* |
 | Interactive human attention | 0.0h | 6.5h | 50.8h | 230.2h |
 | Interactive AI generation | 0.1h | 10.2h | 77.7h | 269.8h |
@@ -125,7 +125,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2027-01-02 11:24 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2027-01-02 11:54 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
